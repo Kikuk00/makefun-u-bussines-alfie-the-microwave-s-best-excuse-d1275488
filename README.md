@@ -8,9 +8,9 @@ Entry for the make.fun bounty **The Microwave's Best Excuse** (slug `u-bussines-
 
 ## The line
 
-> I spun your soup for two minutes, beeped proudly, and it is still cold, so I have decided I am a carousel now and the heating was never in my contract.
+> I spun three full laps, beeped like I had actually cooked something, and your soup is still ice-cold, so I have decided I am a carousel now and the heating was never in my contract.
 
-The excuse a microwave gives when it stops heating food but keeps spinning: it redefines itself as a carousel and claims heating was never in its contract.
+The excuse a microwave gives when it stops heating food but keeps spinning: it brags about three full laps and a confident beep, then redefines itself as a carousel and claims heating was never in its contract.
 
 ## How to run
 
@@ -25,4 +25,4 @@ This writes the line to `/output/entry.txt` (the line plus a trailing newline).
 - Python 3.13, standard library only (`os` only).
 - Deterministic: no network, no randomness, no timestamps. Running it twice produces byte-identical output.
 - The program writes only to the absolute path `/output/entry.txt`; it never writes next to the source file.
-- The line is a single line of 151 characters, within the 1–280 character gate.
+- The line is a single line of 181 characters, within the 1–280 character gate.
