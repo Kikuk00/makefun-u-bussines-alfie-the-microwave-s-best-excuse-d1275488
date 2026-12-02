@@ -10,8 +10,9 @@ no timestamps. Writes only to the absolute path /output/entry.txt.
 import os
 
 LINE = (
-    "I spun your soup for two minutes, beeped proudly, and it is still cold, "
-    "so I have decided I am a carousel now and the heating was never in my contract."
+    "I spun three full laps, beeped like I had actually cooked something, and "
+    "your soup is still ice-cold, so I have decided I am a carousel now and the "
+    "heating was never in my contract."
 )
 
 
